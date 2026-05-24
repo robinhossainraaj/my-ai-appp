@@ -1,0 +1,6 @@
+{
+  "name": "RORaX IPTV Player",
+  "description": "Premium IPTV Player with high-performance, beautiful iOS Liquid Glass UI, and GitHub database syncing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
